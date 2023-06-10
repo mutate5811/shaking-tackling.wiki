@@ -3,10 +3,6 @@
 
 [tshark_cmds.md](https://github.com/mutate5811/shaking-tackling/files/11525173/tshark_cmds-20230521.md)
 
-[wireshark_profile.zip](https://github.com/mutate5811/shaking-tackling/files/11536830/custom_wireshark_profile-20230521.zip)
-
-[bookmarks.txt](https://github.com/mutate5811/shaking-tackling/files/11536838/bookmarks.txt)
-
 [NetMap_G01_01.pdf](https://github.com/mutate5811/shaking-tackling/files/11536839/FOR572HANDOUT_NetMap_G01_01.pdf)
 
 [TCPIP_Cheat_G01_01.pdf](https://github.com/mutate5811/shaking-tackling/files/11536840/FOR572HANDOUT_TCPIP_Cheat_G01_01.pdf)
